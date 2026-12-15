@@ -107,6 +107,9 @@ func _start(token: String) -> void:
 	var url := TokenStore.load_url()
 	if url == "":
 		_status.text = "Link: no server set (DUNGEON_URL in the environment or .env)"
+		if _smoke:
+			printerr("[smoke] FAIL: no server set (DUNGEON_URL in the environment or .env)")
+			get_tree().quit(1)
 		return
 	_signin.visible = false
 	Net.connect_to_server(token, url)
