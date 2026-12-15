@@ -1,0 +1,22 @@
+# Godot
+.godot/
+export/
+export_presets.cfg
+*.translation
+
+# Secrets: the game token never goes in the repo
+.env
+*.token
+
+# Organisers' material: kept locally, never published
+docs/spec/
+docs/game-jam-prompt.md
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Nix / direnv
+.direnv/
+result
